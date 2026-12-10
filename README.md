@@ -24,7 +24,7 @@ I build modern interfaces, backend services, and real-time applications. My proj
 
 ## 🚀 Featured Projects
 
-A selection of projects I lead and maintain, across personal finance, motorsport, racing simulation, and 3D games.
+A selection of projects I lead and maintain, across personal finance, motorsport, racing simulation, and gaming e-commerce.
 
 <div align="center">
 
@@ -42,7 +42,7 @@ A selection of projects I lead and maintain, across personal finance, motorsport
       <p><a href="https://github.com/Quick-grid/simulator"><img src="assets/project-cards/quick-grid-card.png" width="100%" alt="Quick-grid featured project — JavaScript, Vite, Express, WebSockets" /></a></p>
     </td>
     <td align="center" width="50%">
-      <p><a href="https://github.com/SkyKyuu/skykyuu-frontend"><img src="assets/project-cards/skykyuu-card.png" width="100%" alt="SkyKyuu featured project — React, Babylon.js, Java, Spring WebFlux" /></a></p>
+      <p><a href="https://github.com/Eduardo-T-Lino/dotnet"><img src="assets/project-cards/electrostore-card.png" width="100%" alt="ElectroStore — gaming e-commerce with React Native, Expo, ASP.NET Core, and PostgreSQL" /></a></p>
     </td>
   </tr>
 </table>
@@ -60,6 +60,7 @@ A selection of projects I lead and maintain, across personal finance, motorsport
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
@@ -70,6 +71,8 @@ A selection of projects I lead and maintain, across personal finance, motorsport
 <br />
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -87,7 +90,13 @@ A selection of projects I lead and maintain, across personal finance, motorsport
 ![Express](https://img.shields.io/badge/Express-333333?style=for-the-badge&logo=express&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring WebFlux](https://img.shields.io/badge/Spring_WebFlux-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
 ![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
 ![WebSockets](https://img.shields.io/badge/WebSockets-21252B?style=for-the-badge&logo=socketdotio&logoColor=white)
@@ -100,8 +109,12 @@ A selection of projects I lead and maintain, across personal finance, motorsport
 
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
 </details>
 
